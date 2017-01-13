@@ -17,6 +17,10 @@ Instantiation using an instance factory method
 
 DI exists in two major variants, Constructor-based dependency injection and Setter-based dependency injection.
 
+Constructor-based DI is accomplished by the container invoking a constructor with a number of arguments, each representing a dependency. 
+
+Setter-based DI is accomplished by the container calling setter methods on your beans after invoking a no-argument constructor or no-argument static factory method to instantiate your bean.
+
 
 
 
